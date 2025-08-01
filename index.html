@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Definimos el conjunto de caracteres y la escala de la vista -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la página -->
+    <title>Lenguajes de Programación Web</title>
+    <!-- Enlazamos los archivos CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon -->
+    <link rel="icon" href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Botón de cambio de tema (claro/oscuro) -->
+    <button id="theme-toggle" aria-label="Cambiar tema">
+        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+    </button>
+
+    <!-- Botón de menú para móviles -->
+    <button id="mobile-menu-btn" aria-label="Menú">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Menú de navegación -->
+    <nav id="main-nav" class="main-nav">
+        <ul>
+            <li><a href="#intro" class="nav-link">Introducción</a></li>
+            <li><a href="#secciones" class="nav-link">Conceptos Generales</a></li>
+            <li><a href="#lenguajes" class="nav-link">Lenguajes</a></li>
+            <li><a href="#" id="nav-close" class="nav-close">&times;</a></li>
+        </ul>
+    </nav>
+
+    <!-- Botón de volver arriba -->
+    <button id="back-to-top" aria-label="Volver arriba">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+
+    <!-- Contenedor principal de la página -->
+    <div class="container">
+        <!-- Sección de introducción -->
+        <section id="intro" class="section">
+            <!-- Título principal con animación -->
+            <h1 class="fade-in">Lenguajes de programación orientados al desarrollo para WEB</h1>
+            
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h2>Descubre el mundo del desarrollo web</h2>
+                    <p>Explora los lenguajes que dan vida a la web moderna, desde el frontend hasta el backend.</p>
+                    <a href="#secciones" class="btn">Comenzar</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="hero-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" class="hero-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="hero-icon">
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de conceptos generales -->
+        <section id="secciones" class="section">
+            <h2 class="section-title">Conceptos Generales</h2>
+            <p class="section-description">Explora los fundamentos y características de los lenguajes de programación web.</p>
+            
+            <!-- Contenedor de tarjetas conceptuales -->
+            <div class="cards-container concepts-grid">
+                <div class="card" data-section="concepto">
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="Concepto">
+                    </div>
+                    <h3>Concepto</h3>
+                    <p>Fundamentos de los lenguajes web</p>
+                    <button class="card-btn">Ver más</button>
+                </div>
+                <div class="card" data-section="caracteristicas">
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="Características">
+                    </div>
+                    <h3>Características</h3>
+                    <p>Propiedades que definen los lenguajes web</p>
+                    <button class="card-btn">Ver más</button>
+                </div>
+                <div class="card" data-section="similitudes">
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="Similitudes">
+                    </div>
+                    <h3>Similitudes y Diferencias</h3>
+                    <p>Comparativa entre lenguajes</p>
+                    <button class="card-btn">Ver más</button>
+                </div>
+                <div class="card" data-section="herramientas">
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="Herramientas">
+                    </div>
+                    <h3>Herramientas</h3>
+                    <p>Recursos para el desarrollo web</p>
+                    <button class="card-btn">Ver más</button>
+                </div>
+                <div class="card" data-section="aplicaciones">
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="Aplicaciones">
+                    </div>
+                    <h3>Aplicaciones</h3>
+                    <p>Usos comunes en la industria</p>
+                    <button class="card-btn">Ver más</button>
+                </div>
+                <div class="card" data-section="seguridad">
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Seguridad">
+                    </div>
+                    <h3>Seguridad</h3>
+                    <p>Consideraciones de seguridad en la web</p>
+                    <button class="card-btn">Ver más</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de lenguajes específicos -->
+        <section id="lenguajes" class="section">
+            <h2 class="section-title">Lenguajes de Programación Web</h2>
+            <p class="section-description">Conoce los principales lenguajes utilizados en el desarrollo web moderno.</p>
+            
+            <!-- Contenedor de tarjetas de lenguajes -->
+            <div class="cards-container languages-grid">
+                <div class="card language-card" data-language="html-css">
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML y CSS">
+                    </div>
+                    <h3>HTML y CSS</h3>
+                    <p>Estructura y diseño visual de la web</p>
+                    <div class="tags">
+                        <span class="tag">Frontend</span>
+                        <span class="tag">Esencial</span>
+                    </div>
+                    <button class="card-btn">Explorar</button>
+                </div>
+                <div class="card language-card" data-language="javascript">
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>Interactividad y lógica del cliente</p>
+                    <div class="tags">
+                        <span class="tag">Frontend</span>
+                        <span class="tag">Backend</span>
+                    </div>
+                    <button class="card-btn">Explorar</button>
+                </div>
+                <div class="card language-card" data-language="php">
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP">
+                    </div>
+                    <h3>PHP</h3>
+                    <p>Procesamiento del lado del servidor</p>
+                    <div class="tags">
+                        <span class="tag">Backend</span>
+                    </div>
+                    <button class="card-btn">Explorar</button>
+                </div>
+                <div class="card language-card" data-language="python">
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                    </div>
+                    <h3>Python</h3>
+                    <p>Versatilidad y simplicidad en el backend</p>
+                    <div class="tags">
+                        <span class="tag">Backend</span>
+                        <span class="tag">AI</span>
+                    </div>
+                    <button class="card-btn">Explorar</button>
+                </div>
+                <div class="card language-card" data-language="ruby">
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg" alt="Ruby">
+                    </div>
+                    <h3>Ruby</h3>
+                    <p>Desarrollo ágil con Ruby on Rails</p>
+                    <div class="tags">
+                        <span class="tag">Backend</span>
+                    </div>
+                    <button class="card-btn">Explorar</button>
+                </div>
+                <div class="card language-card" data-language="java">
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                    </div>
+                    <h3>Java</h3>
+                    <p>Robustez para aplicaciones empresariales</p>
+                    <div class="tags">
+                        <span class="tag">Backend</span>
+                        <span class="tag">Empresarial</span>
+                    </div>
+                    <button class="card-btn">Explorar</button>
+                </div>
+                <div class="card language-card" data-language="csharp">
+                    <div class="card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#">
+                    </div>
+                    <h3>C#</h3>
+                    <p>Desarrollo con el ecosistema .NET</p>
+                    <div class="tags">
+                        <span class="tag">Backend</span>
+                        <span class="tag">Microsoft</span>
+                    </div>
+                    <button class="card-btn">Explorar</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pie de página -->
+        <footer class="footer">
+            <p>© 2025 Lenguajes de Programación Web | Diseñado para una experiencia educativa óptima</p>
+        </footer>
+    </div>
+
+    <!-- Modal para mostrar información detallada -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title">Título</h2>
+                <button class="close" aria-label="Cerrar">&times;</button>
+            </div>
+            <div class="modal-tabs" id="modal-tabs"></div>
+            <div id="modal-body" class="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Overlay para cuando el modal está abierto -->
+    <div id="overlay" class="overlay"></div>
+
+    <!-- Script principal -->
+    <script src="script.js"></script>
+</body>
+</html>
